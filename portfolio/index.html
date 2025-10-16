@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>개발자 포트폴리오 | Developer Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 커스텀 커서 -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- 네비게이션 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">DevPortfolio</span>
+                <span class="logo-bracket">/&gt;</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#about" class="nav-link">소개</a></li>
+                <li><a href="#skills" class="nav-link">기술스택</a></li>
+                <li><a href="#projects" class="nav-link">프로젝트</a></li>
+                <li><a href="#improvement" class="nav-link">보완점</a></li>
+                <li><a href="#contact" class="nav-link">연락처</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero 섹션 -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        안녕하세요, <span class="gradient-text">풀스택 개발자</span> 
+                        <br>김개발입니다
+                    </h1>
+                    <p class="hero-description">
+                        혁신적인 웹 솔루션을 만드는 것을 좋아하는 개발자입니다.
+                        <br>사용자 경험과 코드 품질을 최우선으로 생각합니다.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">프로젝트 보기</a>
+                        <a href="#contact" class="btn btn-secondary">연락하기</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-img-container">
+                        <div class="animated-border"></div>
+                        <div class="profile-placeholder">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span></span>
+                <p>Scroll Down</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 소개 섹션 -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">01.</span>
+                <h2 class="section-title">자기소개</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-paragraph">
+                        안녕하세요! 저는 <span class="highlight">5년차 풀스택 개발자</span>로서, 
+                        사용자 중심의 웹 애플리케이션을 설계하고 구현하는 것을 전문으로 합니다.
+                    </p>
+                    <p class="about-paragraph">
+                        처음 프로그래밍을 시작한 것은 대학교 때였고, 그 이후로 끊임없이 배우고 성장해왔습니다. 
+                        특히 <span class="highlight">프론트엔드 개발</span>에 열정을 가지고 있으며, 
+                        최신 기술 트렌드를 따라가는 것을 즐깁니다.
+                    </p>
+                    <p class="about-paragraph">
+                        현재는 <span class="highlight">스타트업</span>에서 근무하며 다양한 프로젝트를 진행하고 있습니다. 
+                        팀원들과 협업하여 비즈니스 문제를 해결하고, 
+                        사용자에게 가치를 제공하는 제품을 만드는 것에 큰 보람을 느낍니다.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">5+</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">30+</div>
+                            <div class="stat-label">Projects Completed</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">15+</div>
+                            <div class="stat-label">Happy Clients</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-img-wrapper">
+                        <div class="code-snippet">
+                            <div class="code-header">
+                                <span class="code-dot red"></span>
+                                <span class="code-dot yellow"></span>
+                                <span class="code-dot green"></span>
+                            </div>
+                            <pre class="code-content">
+<span class="code-keyword">const</span> <span class="code-variable">developer</span> = {
+  <span class="code-property">name</span>: <span class="code-string">"김개발"</span>,
+  <span class="code-property">role</span>: <span class="code-string">"Full Stack Developer"</span>,
+  <span class="code-property">location</span>: <span class="code-string">"Seoul, Korea"</span>,
+  <span class="code-property">passion</span>: <span class="code-string">"Creating great UX"</span>,
+  <span class="code-property">coffee</span>: <span class="code-number">Infinity</span>,
+  <span class="code-property">skills</span>: [
+    <span class="code-string">"JavaScript"</span>, <span class="code-string">"React"</span>, 
+    <span class="code-string">"Node.js"</span>, <span class="code-string">"Python"</span>
+  ]
+};
+                            </pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 기술스택 섹션 -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">02.</span>
+                <h2 class="section-title">기술 스택</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="skills-content">
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>Frontend</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fab fa-html5"></i>
+                            <span>HTML5</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-css3-alt"></i>
+                            <span>CSS3/SCSS</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-js"></i>
+                            <span>JavaScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="92"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-react"></i>
+                            <span>React</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="88"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-vuejs"></i>
+                            <span>Vue.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-server"></i>
+                        <h3>Backend</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fab fa-node-js"></i>
+                            <span>Node.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="87"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-python"></i>
+                            <span>Python</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="83"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <span>MongoDB</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <span>MySQL</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-fire"></i>
+                            <span>Express.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="86"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-tools"></i>
+                        <h3>Tools & Others</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fab fa-git-alt"></i>
+                            <span>Git</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-docker"></i>
+                            <span>Docker</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="78"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-aws"></i>
+                            <span>AWS</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="75"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-figma"></i>
+                            <span>Figma</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="82"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-project-diagram"></i>
+                            <span>REST API</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="88"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 프로젝트 섹션 -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">03.</span>
+                <h2 class="section-title">진행한 프로젝트</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="projects-grid">
+                <!-- 프로젝트 1 -->
+                <div class="project-card" data-project="1">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <i class="fas fa-external-link-alt"></i>
+                        </div>
+                        <div class="project-placeholder">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">MongoDB</span>
+                        </div>
+                        <h3 class="project-title">E-커머스 플랫폼</h3>
+                        <p class="project-description">
+                            완전한 기능을 갖춘 전자상거래 플랫폼으로 사용자 인증, 장바구니, 결제 시스템을 포함합니다.
+                        </p>
+                        <div class="project-footer">
+                            <span class="project-date"><i class="far fa-calendar"></i> 2024.03 - 2024.06</span>
+                            <a href="projects/project1.html" class="project-link">자세히 보기 →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 프로젝트 2 -->
+                <div class="project-card" data-project="2">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <i class="fas fa-external-link-alt"></i>
+                        </div>
+                        <div class="project-placeholder">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">Vue.js</span>
+                            <span class="tag">Express</span>
+                            <span class="tag">MySQL</span>
+                        </div>
+                        <h3 class="project-title">프로젝트 관리 도구</h3>
+                        <p class="project-description">
+                            팀 협업을 위한 칸반 보드 기반 프로젝트 관리 애플리케이션입니다. 실시간 동기화를 지원합니다.
+                        </p>
+                        <div class="project-footer">
+                            <span class="project-date"><i class="far fa-calendar"></i> 2023.12 - 2024.02</span>
+                            <a href="projects/project2.html" class="project-link">자세히 보기 →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 프로젝트 3 -->
+                <div class="project-card" data-project="3">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <i class="fas fa-external-link-alt"></i>
+                        </div>
+                        <div class="project-placeholder">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">AWS</span>
+                        </div>
+                        <h3 class="project-title">데이터 시각화 대시보드</h3>
+                        <p class="project-description">
+                            실시간 데이터 분석 및 시각화를 제공하는 대시보드입니다. 다양한 차트와 필터 기능을 제공합니다.
+                        </p>
+                        <div class="project-footer">
+                            <span class="project-date"><i class="far fa-calendar"></i> 2023.09 - 2023.11</span>
+                            <a href="projects/project3.html" class="project-link">자세히 보기 →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 프로젝트 4 -->
+                <div class="project-card" data-project="4">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <i class="fas fa-external-link-alt"></i>
+                        </div>
+                        <div class="project-placeholder">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">React Native</span>
+                            <span class="tag">Firebase</span>
+                            <span class="tag">Socket.io</span>
+                        </div>
+                        <h3 class="project-title">실시간 채팅 앱</h3>
+                        <p class="project-description">
+                            WebSocket 기반의 실시간 메시징 애플리케이션입니다. 파일 공유 및 알림 기능을 포함합니다.
+                        </p>
+                        <div class="project-footer">
+                            <span class="project-date"><i class="far fa-calendar"></i> 2023.06 - 2023.08</span>
+                            <a href="projects/project4.html" class="project-link">자세히 보기 →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 프로젝트 5 -->
+                <div class="project-card" data-project="5">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <i class="fas fa-external-link-alt"></i>
+                        </div>
+                        <div class="project-placeholder">
+                            <i class="fas fa-blog"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">Next.js</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">Tailwind</span>
+                        </div>
+                        <h3 class="project-title">개인 블로그 플랫폼</h3>
+                        <p class="project-description">
+                            SEO 최적화된 정적 사이트 생성기 기반 블로그입니다. 마크다운 에디터와 댓글 시스템을 포함합니다.
+                        </p>
+                        <div class="project-footer">
+                            <span class="project-date"><i class="far fa-calendar"></i> 2023.03 - 2023.05</span>
+                            <a href="projects/project5.html" class="project-link">자세히 보기 →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 프로젝트 6 -->
+                <div class="project-card" data-project="6">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <i class="fas fa-external-link-alt"></i>
+                        </div>
+                        <div class="project-placeholder">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">TensorFlow</span>
+                            <span class="tag">Flask</span>
+                        </div>
+                        <h3 class="project-title">AI 챗봇 시스템</h3>
+                        <p class="project-description">
+                            자연어 처리를 활용한 고객 서비스 챗봇입니다. 머신러닝 모델을 통해 학습하고 개선됩니다.
+                        </p>
+                        <div class="project-footer">
+                            <span class="project-date"><i class="far fa-calendar"></i> 2022.12 - 2023.02</span>
+                            <a href="projects/project6.html" class="project-link">자세히 보기 →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 보완할 점 섹션 -->
+    <section class="improvement" id="improvement">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">04.</span>
+                <h2 class="section-title">개선하고 싶은 점</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="improvement-content">
+                <div class="improvement-intro">
+                    <p>
+                        끊임없는 학습과 발전을 통해 더 나은 개발자가 되고자 합니다. 
+                        현재 집중하고 있는 개선 영역입니다.
+                    </p>
+                </div>
+                <div class="improvement-grid">
+                    <div class="improvement-card">
+                        <div class="improvement-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>코드 품질 향상</h3>
+                        <p>
+                            클린 코드 원칙을 더욱 체계적으로 적용하고, 
+                            테스트 커버리지를 높이는 것에 집중하고 있습니다. 
+                            TDD 방법론을 일상적으로 적용하는 것이 목표입니다.
+                        </p>
+                        <ul class="improvement-list">
+                            <li><i class="fas fa-check"></i> 단위 테스트 작성 습관화</li>
+                            <li><i class="fas fa-check"></i> 코드 리뷰 프로세스 개선</li>
+                            <li><i class="fas fa-check"></i> 리팩토링 기술 향상</li>
+                        </ul>
+                    </div>
+
+                    <div class="improvement-card">
+                        <div class="improvement-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>알고리즘 & 자료구조</h3>
+                        <p>
+                            복잡한 문제를 효율적으로 해결하기 위해 
+                            알고리즘과 자료구조에 대한 이해를 깊게 하고 있습니다. 
+                            매일 코딩 테스트 문제를 풀며 실력을 향상시키고 있습니다.
+                        </p>
+                        <ul class="improvement-list">
+                            <li><i class="fas fa-check"></i> 일일 알고리즘 문제 풀이</li>
+                            <li><i class="fas fa-check"></i> 시간/공간 복잡도 분석</li>
+                            <li><i class="fas fa-check"></i> 최적화 기법 학습</li>
+                        </ul>
+                    </div>
+
+                    <div class="improvement-card">
+                        <div class="improvement-icon">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <h3>시스템 아키텍처</h3>
+                        <p>
+                            확장 가능하고 유지보수가 용이한 시스템 설계 능력을 
+                            키우고 있습니다. 마이크로서비스 아키텍처와 
+                            분산 시스템에 대한 이해를 넓히는 중입니다.
+                        </p>
+                        <ul class="improvement-list">
+                            <li><i class="fas fa-check"></i> 마이크로서비스 패턴 학습</li>
+                            <li><i class="fas fa-check"></i> 클라우드 네이티브 아키텍처</li>
+                            <li><i class="fas fa-check"></i> 성능 최적화 기법</li>
+                        </ul>
+                    </div>
+
+                    <div class="improvement-card">
+                        <div class="improvement-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>커뮤니케이션 스킬</h3>
+                        <p>
+                            기술적 내용을 비개발자에게도 명확히 전달하는 능력과 
+                            팀 내 협업 능력을 향상시키고 있습니다. 
+                            적극적인 지식 공유와 멘토링을 통해 성장하고 있습니다.
+                        </p>
+                        <ul class="improvement-list">
+                            <li><i class="fas fa-check"></i> 기술 블로그 작성</li>
+                            <li><i class="fas fa-check"></i> 발표 및 세미나 참여</li>
+                            <li><i class="fas fa-check"></i> 주니어 개발자 멘토링</li>
+                        </ul>
+                    </div>
+
+                    <div class="improvement-card">
+                        <div class="improvement-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>보안 지식</h3>
+                        <p>
+                            웹 애플리케이션 보안에 대한 이해를 높이고, 
+                            보안 취약점을 사전에 예방하는 개발 습관을 
+                            기르는 것에 집중하고 있습니다.
+                        </p>
+                        <ul class="improvement-list">
+                            <li><i class="fas fa-check"></i> OWASP Top 10 학습</li>
+                            <li><i class="fas fa-check"></i> 보안 코딩 가이드라인</li>
+                            <li><i class="fas fa-check"></i> 침투 테스트 기초</li>
+                        </ul>
+                    </div>
+
+                    <div class="improvement-card">
+                        <div class="improvement-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3>모바일 개발</h3>
+                        <p>
+                            크로스 플랫폼 모바일 개발 능력을 향상시키고 있습니다. 
+                            React Native와 Flutter를 활용한 
+                            네이티브 수준의 앱 개발을 목표로 하고 있습니다.
+                        </p>
+                        <ul class="improvement-list">
+                            <li><i class="fas fa-check"></i> React Native 심화</li>
+                            <li><i class="fas fa-check"></i> 모바일 UI/UX 패턴</li>
+                            <li><i class="fas fa-check"></i> 앱 성능 최적화</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 연락처 섹션 -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">05.</span>
+                <h2 class="section-title">연락하기</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-text">
+                    <h3>프로젝트 제안이나 협업 문의를 환영합니다!</h3>
+                    <p>
+                        새로운 프로젝트, 비즈니스 기회, 또는 단순히 인사를 나누고 싶으시다면 
+                        언제든지 연락 주세요. 24시간 내에 답변 드리겠습니다.
+                    </p>
+                </div>
+                <div class="contact-cards">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h4>이메일</h4>
+                        <a href="mailto:developer@example.com" class="contact-link">
+                            developer@example.com
+                        </a>
+                        <p>업무 관련 문의</p>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <h4>GitHub</h4>
+                        <a href="https://github.com/developer" target="_blank" class="contact-link">
+                            github.com/developer
+                        </a>
+                        <p>오픈소스 프로젝트</p>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <h4>LinkedIn</h4>
+                        <a href="https://linkedin.com/in/developer" target="_blank" class="contact-link">
+                            linkedin.com/in/developer
+                        </a>
+                        <p>전문적인 네트워킹</p>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-blog"></i>
+                        </div>
+                        <h4>Tech Blog</h4>
+                        <a href="https://blog.example.com" target="_blank" class="contact-link">
+                            blog.example.com
+                        </a>
+                        <p>기술 블로그</p>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="name">이름</label>
+                            <input type="text" id="name" name="name" placeholder="홍길동" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">이메일</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">제목</label>
+                            <input type="text" id="subject" name="subject" placeholder="프로젝트 관련 문의" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">메시지</label>
+                            <textarea id="message" name="message" rows="6" placeholder="메시지를 입력하세요..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">메시지 보내기</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2024 Developer Portfolio. Made with <span class="heart">❤</span> and lots of <i class="fas fa-coffee"></i></p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="mailto:developer@example.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top 버튼 -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
